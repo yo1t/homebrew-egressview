@@ -1,6 +1,6 @@
 cask "egressview-agent" do
-  version "0.5.150"
-  sha256 "8cea4b0af205855830d07bb0f6a6b1c765288e649bd5bdb2db7202d3566d1773"
+  version "0.5.151"
+  sha256 "278c00de3f5f2fb7bd24bf454e9dde7b8e6b6d6b969b3e6d7940d6d272e3c556"
 
   url "https://dl.egressview.com/macos/egressview-agent-#{version}.pkg"
   name "EgressView Agent"
